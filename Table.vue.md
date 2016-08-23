@@ -122,9 +122,11 @@ props: {
     <V-table :config="params" :data="data"></V-table>
     ```
     ```javascript
-    components:{
-        VTable
-    },
+    import VTable from '../components/public/Table.vue'
+    export default{
+        components:{
+            VTable
+        },
     ```
 
 ##### [测试用例(暂无)]()
