@@ -114,4 +114,17 @@ props: {
     - pageCount：总页数，如果不传，则会依据`total`、`pageSize`进行计算
 
 
+* 使用方法
+
+    例如：
+    
+    ```javascript
+    <V-table :config="params" :data="data"></V-table>
+    ```
+    ```javascript
+    components:{
+        VTable
+    },
+    ```
+
 ##### [测试用例(暂无)]()
