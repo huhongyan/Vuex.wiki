@@ -38,6 +38,8 @@ props: {
     * ascClass：明确指出`asc`方式排序时的表头样式，组件内为默认值`'m-sort-asc'`编写了初步样式
     
     * descClass： 明确指出为`desc`方式排序时表头的样式，组件内为默认值`'m-sort-desc'`编写了初步样式
+
+    * pagination：配置是否分页，默认为false，不显示分页
     
     * pageSize: 每页展示的数据量, Number类型或可转成Number类型的值，默认值为`pageList`的第一项
     
