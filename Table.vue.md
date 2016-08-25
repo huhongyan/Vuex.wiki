@@ -39,6 +39,8 @@ props: {
     
     * descClass： 明确指出为`desc`方式排序时表头的样式，组件内为默认值`'m-sort-desc'`编写了初步样式
 
+    * sequence：序号，配置了这项则表示要显示序号，除非明确赋值 `false`, 其值非boolean时则作为表头的内容
+
     * pagination：配置是否分页，默认为false，不显示分页
     
     * pageSize: 每页展示的数据量, Number类型或可转成Number类型的值，默认值为`pageList`的第一项
