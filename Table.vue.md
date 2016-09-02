@@ -47,7 +47,7 @@ props: {
     
     * pageList：可选择的每页记录数，默认值为`[10, 20, 50]`，亦可传递如`['10', '20', '50']`
 
-    * callback: function类型，当发生排序、页面跳转、页面展示数据条数变化时会触发该回调
+    * callback: function类型，当发生排序、页面跳转、页面展示数据条数变化时会触发该回调，函数里面的this指向当前组件
     
         - sort：Object类型，封装了发生排序的字段以及排序方式，如`{'name': 'desc', 'txt': 'asc'}`
         
@@ -71,7 +71,7 @@ props: {
         
         - order：排序方式，值为`'desc'`、`'asc'`，由于数据是由使用者传入，所以这个项只是在初始化的时候让表头显示对应的可排序样式
         
-        - formatter：function类型，格式化展示数据。
+        - formatter：function类型，格式化展示数据，函数里面的this指向当前组件
         
             + 第一个参数：该字段数据的值
             
@@ -99,7 +99,7 @@ props: {
             
             + className：按钮的样式
             
-            + handler： function类型，按钮被点击时的回调
+            + handler： function类型，按钮被点击时的回调，函数里面的this指向当前组件
             
                 * 第一个参数：所在行的数据
                 
